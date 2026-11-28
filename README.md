@@ -71,16 +71,7 @@
 
 <!-- ==================== 04 // LIVE NEURAL TELEMETRY ==================== -->
 <img src="./assets/sec-telemetry.svg" width="100%" alt="04 // Live Neural Telemetry" />
-
-<p align="center">
-  <img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=qaseebahmad&theme=2077" alt="GitHub Activity Overview" />
-</p>
-
-<p align="center">
-  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=qaseebahmad&theme=2077" alt="Top Languages" />
-  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=qaseebahmad&theme=2077" alt="GitHub Stats" />
-  <img height="175" src="https://streak-stats.demolab.com?user=qaseebahmad&theme=cyberpunk&hide_border=true&background=080C18&ring=00F5D4&fire=F72585&currStreakLabel=00F5D4&sideLabels=C77DFF&dates=94A3B8" alt="GitHub Streak" />
-</p>
+<img src="./assets/cyber-telemetry.svg" width="100%" alt="Qaseeb Ahmad Live Cyber Telemetry Command Deck" />
 
 <br />
 
