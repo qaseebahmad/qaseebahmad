@@ -3,67 +3,41 @@
 <!-- ==================== HERO CYBER BANNER ==================== -->
 <img src="./assets/hero-banner.svg" width="100%" alt="Qaseeb Ahmad — Full-Stack, Flutter, AI/ML & Agent Engineer" />
 
-<br />
+<!-- ==================== HOLOGRAPHIC ROLE VISOR ==================== -->
+<img src="./assets/cyber-visor.svg" width="100%" alt="Animated Cyber Role Switcher" />
 
-<!-- ==================== DYNAMIC TYPING TERMINAL ==================== -->
-<a href="https://github.com/qaseebahmad">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=00F5D4&center=true&vCenter=true&width=820&height=42&lines=%3E+Full-Stack+Developer+%7C+Scalable+Web+%26+Cloud+Architectures;%3E+Flutter+Developer+%7C+High-FPS+Cross-Platform+Experiences;%3E+AI+%2F+ML+Engineer+%7C+Deep+Learning%2C+LLMs+%26+RAG+Pipelines;%3E+AI+Agent+Engineer+%7C+Autonomous+Multi-Agent+Systems+%26+MCP" alt="Typing SVG" />
-</a>
-
-<br />
-
-<!-- ==================== NEON TELEMETRY & CONTACT BADGES ==================== -->
+<!-- ==================== CHAMFERED SCI-FI ACTION CAPSULES ==================== -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=qaseebahmad&label=NEURAL%20VIEWS&color=00f5d4&style=for-the-badge&labelColor=080c18" alt="Profile Views" />
-  <a href="https://github.com/qaseebahmad?tab=followers">
-    <img src="https://img.shields.io/github/followers/qaseebahmad?label=NETWORK&style=for-the-badge&color=9b5de5&labelColor=080c18&logo=github&logoColor=00f5d4" alt="Followers" />
+  <a href="https://github.com/qaseebahmad?tab=repositories">
+    <img src="./assets/btn-github.svg" height="40" alt="GitHub HQ @qaseebahmad" />
   </a>
+  &nbsp;
   <a href="mailto:qaseebahmed@gmail.com">
-    <img src="https://img.shields.io/badge/TRANSMIT-qaseebahmed%40gmail.com-f72585?style=for-the-badge&labelColor=080c18&logo=gmail&logoColor=f72585" alt="Email Qaseeb Ahmad" />
+    <img src="./assets/btn-transmit.svg" height="40" alt="Email qaseebahmed@gmail.com" />
   </a>
-  <img src="https://img.shields.io/badge/STATUS-BUILDING%20AUTONOMOUS%20SYSTEMS-00bbf9?style=for-the-badge&labelColor=080c18" alt="Status" />
+  &nbsp;
+  <a href="https://github.com/qaseebahmad">
+    <img src="./assets/btn-status.svg" height="40" alt="Shipping Autonomous AI" />
+  </a>
 </p>
 
-<img src="./assets/neural-divider.svg" width="100%" alt="Divider" />
+<br />
 
-</div>
+<!-- ==================== 01 // NEURAL IDENTITY & TELEMETRY DOSSIER ==================== -->
+<img src="./assets/neural-identity.svg" width="100%" alt="01 // Neural Identity & Capability Telemetry" />
 
-## ⚡ `root@qaseebahmad:~# cat identity.ts`
+<br /><br />
 
-```ts
-const qaseebAhmad = {
-  handle: "@qaseebahmad",
-  roles: [
-    "Full-Stack Software Engineer",
-    "Flutter Cross-Platform Developer",
-    "AI / Machine Learning Engineer",
-    "Autonomous AI Agent Engineer",
-  ],
-  mission: "Engineering intelligent systems end-to-end — from autonomous LLM agent swarms & ML models to blazing-fast web backends and 120fps Flutter apps.",
-  architecture: {
-    agents:    ["LangGraph", "CrewAI", "MCP Servers", "Tool Calling", "Multi-Agent Orchestration"],
-    ai_ml:     ["PyTorch", "TensorFlow", "RAG Pipelines", "Vector Databases", "LLM Fine-Tuning"],
-    fullstack: ["Next.js", "React", "TypeScript", "FastAPI", "Node.js", "PostgreSQL", "Docker"],
-    mobile:    ["Flutter", "Dart 3", "Riverpod / BLoC", "Firebase", "Supabase", "Custom Animations"],
-  },
-  currentFocus: "Productionizing Autonomous AI Agents & Full-Stack AI-Native Products",
-};
-```
-
-<div align="center">
-
-<img src="./assets/neural-divider.svg" width="100%" alt="Divider" />
-
-## 🧬 `// SYSTEM_CAPABILITIES :: CORE DOMAINS`
-
+<!-- ==================== 02 // CORE ENGINEERING DOMAINS ==================== -->
+<img src="./assets/sec-domains.svg" width="100%" alt="02 // Core Engineering Domains" />
 <img src="./assets/agent-architecture.svg" width="100%" alt="Engineering Capabilities Matrix" />
 
-<br />
-<img src="./assets/neural-divider.svg" width="100%" alt="Divider" />
+<br /><br />
 
-## 🛠️ `// TECH_ARSENAL :: LOADED MODULES`
+<!-- ==================== 03 // CYBER TECH ARSENAL ==================== -->
+<img src="./assets/sec-arsenal.svg" width="100%" alt="03 // Cyber Tech Arsenal" />
 
-### 🤖 AI Agents, LLMs &amp; Machine Learning
+<img src="./assets/sub-ai.svg" width="100%" alt="AI Agents, LLMs & Deep Learning" />
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv&theme=dark" alt="AI ML Core Icons" />
 </p>
@@ -78,24 +52,25 @@ const qaseebAhmad = {
   <img src="https://img.shields.io/badge/RAG_%26_Vector_DBs-080c18?style=for-the-badge&logo=databricks&logoColor=f72585&color=0f172a" alt="RAG & Vector DBs" />
 </p>
 
-### 🌐 Full-Stack Web &amp; Cloud Backend
+<img src="./assets/sub-web.svg" width="100%" alt="Full-Stack Web & Cloud Backend" />
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,tailwind,nodejs,express,fastapi,graphql,html,css&theme=dark" alt="Full-Stack Icons" />
 </p>
 
-### 📱 Cross-Platform Mobile &amp; UI Engineering
+<img src="./assets/sub-mobile.svg" width="100%" alt="Flutter & Cross-Platform Mobile" />
 <p align="center">
   <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,firebase,supabase,figma&theme=dark" alt="Flutter & Mobile Icons" />
 </p>
 
-### 🗄️ Databases, DevOps &amp; Cyber Infrastructure
+<img src="./assets/sub-devops.svg" width="100%" alt="Databases, DevOps & Infrastructure" />
 <p align="center">
   <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,sqlite,docker,linux,bash,git,githubactions,vercel,nginx,vscode&theme=dark" alt="DevOps & Database Icons" />
 </p>
 
-<img src="./assets/neural-divider.svg" width="100%" alt="Divider" />
+<br />
 
-## 📊 `// TELEMETRY :: LIVE GITHUB METRICS`
+<!-- ==================== 04 // LIVE NEURAL TELEMETRY ==================== -->
+<img src="./assets/sec-telemetry.svg" width="100%" alt="04 // Live Neural Telemetry" />
 
 <p align="center">
   <img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=qaseebahmad&theme=2077" alt="GitHub Activity Overview" />
@@ -107,17 +82,19 @@ const qaseebAhmad = {
   <img height="175" src="https://streak-stats.demolab.com?user=qaseebahmad&theme=cyberpunk&hide_border=true&background=080C18&ring=00F5D4&fire=F72585&currStreakLabel=00F5D4&sideLabels=C77DFF&dates=94A3B8" alt="GitHub Streak" />
 </p>
 
-<img src="./assets/neural-divider.svg" width="100%" alt="Divider" />
+<br />
 
-## 🧊 `// MATRIX_GRID :: 3D CONTRIBUTION TOPOLOGY`
+<!-- ==================== 05 // 3D MATRIX TOPOLOGY ==================== -->
+<img src="./assets/sec-topology.svg" width="100%" alt="05 // 3D Matrix Topology" />
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/qaseebahmad/qaseebahmad/3d-contrib/profile-night-rainbow.svg" width="96%" alt="3D Contribution Graph" />
 </p>
 
-<img src="./assets/neural-divider.svg" width="100%" alt="Divider" />
+<br />
 
-## 🐍 `// AUTONOMOUS_AGENT :: CONTRIBUTION SNAKE`
+<!-- ==================== 06 // AUTONOMOUS AGENT SNAKE ==================== -->
+<img src="./assets/sec-snake.svg" width="100%" alt="06 // Autonomous Agent Snake" />
 
 <p align="center">
   <picture>
