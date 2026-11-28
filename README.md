@@ -98,17 +98,13 @@ const qaseebAhmad = {
 ## 📊 `// TELEMETRY :: LIVE GITHUB METRICS`
 
 <p align="center">
-  <img height="185" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=qaseebahmad&theme=2077" alt="GitHub Activity Overview" />
+  <img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=qaseebahmad&theme=2077" alt="GitHub Activity Overview" />
 </p>
 
 <p align="center">
   <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=qaseebahmad&theme=2077" alt="Top Languages" />
   <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=qaseebahmad&theme=2077" alt="GitHub Stats" />
   <img height="175" src="https://streak-stats.demolab.com?user=qaseebahmad&theme=cyberpunk&hide_border=true&background=080C18&ring=00F5D4&fire=F72585&currStreakLabel=00F5D4&sideLabels=C77DFF&dates=94A3B8" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=qaseebahmad&bg_color=060913&color=00f5d4&line=f72585&point=c77dff&area=true&area_color=00bbf9&hide_border=true" alt="Contribution Activity Graph" />
 </p>
 
 <img src="./assets/neural-divider.svg" width="100%" alt="Divider" />
