@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 245" width="100%" height="100%">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#080c18" />
+      <stop offset="100%" stop-color="#05070f" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Ubuntu, sans-serif; }
+    .blink-1 { animation: pulse 2.2s ease-in-out infinite; }
+    .blink-2 { animation: pulse 2.2s ease-in-out 0.55s infinite; }
+    .blink-3 { animation: pulse 2.2s ease-in-out 1.1s infinite; }
+    .blink-4 { animation: pulse 2.2s ease-in-out 1.65s infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+  </style>
+
+  <!-- Card 1: Full-Stack -->
+  <g transform="translate(8, 8)">
+    <rect x="0" y="0" width="284" height="228" rx="14" fill="url(#cardBg)" stroke="#00f5d4" stroke-opacity="0.45" stroke-width="1.4" />
+    <rect x="0" y="0" width="284" height="4" rx="2" fill="#00f5d4" filter="url(#glow)" />
+    <circle cx="24" cy="30" r="5" fill="#00f5d4" class="blink-1" />
+    <text x="38" y="34" fill="#00f5d4" font-size="11.5" font-weight="700" letter-spacing="1.2" class="mono">[01] // FULL-STACK</text>
+    <text x="20" y="64" fill="#f8fafc" font-size="17" font-weight="800" class="sans">Web &amp; Cloud Systems</text>
+    <line x1="20" y1="78" x2="264" y2="78" stroke="#1e293b" stroke-width="1" />
+    <text x="20" y="104" fill="#cbd5e1" font-size="12.5" class="mono">&gt; Next.js / React / TypeScript</text>
+    <text x="20" y="130" fill="#cbd5e1" font-size="12.5" class="mono">&gt; Node.js / FastAPI / REST</text>
+    <text x="20" y="156" fill="#cbd5e1" font-size="12.5" class="mono">&gt; PostgreSQL / MongoDB / Redis</text>
+    <text x="20" y="182" fill="#cbd5e1" font-size="12.5" class="mono">&gt; Docker / CI-CD / Linux Cloud</text>
+    <text x="20" y="211" fill="#00f5d4" font-size="10.5" font-weight="600" class="mono">STATUS :: PRODUCTION_GRADE</text>
+  </g>
+
+  <!-- Card 2: Flutter -->
+  <g transform="translate(308, 8)">
+    <rect x="0" y="0" width="284" height="228" rx="14" fill="url(#cardBg)" stroke="#00bbf9" stroke-opacity="0.45" stroke-width="1.4" />
+    <rect x="0" y="0" width="284" height="4" rx="2" fill="#00bbf9" filter="url(#glow)" />
+    <circle cx="24" cy="30" r="5" fill="#00bbf9" class="blink-2" />
+    <text x="38" y="34" fill="#00bbf9" font-size="11.5" font-weight="700" letter-spacing="1.2" class="mono">[02] // FLUTTER DEV</text>
+    <text x="20" y="64" fill="#f8fafc" font-size="17" font-weight="800" class="sans">Cross-Platform Apps</text>
+    <line x1="20" y1="78" x2="264" y2="78" stroke="#1e293b" stroke-width="1" />
+    <text x="20" y="104" fill="#cbd5e1" font-size="12.5" class="mono">&gt; Flutter &amp; Modern Dart 3</text>
+    <text x="20" y="130" fill="#cbd5e1" font-size="12.5" class="mono">&gt; Riverpod / BLoC Architecture</text>
+    <text x="20" y="156" fill="#cbd5e1" font-size="12.5" class="mono">&gt; 120fps Animations &amp; Custom UI</text>
+    <text x="20" y="182" fill="#cbd5e1" font-size="12.5" class="mono">&gt; Firebase / Supabase / Native</text>
+    <text x="20" y="211" fill="#00bbf9" font-size="10.5" font-weight="600" class="mono">STATUS :: MULTI_PLATFORM</text>
+  </g>
+
+  <!-- Card 3: AI / ML -->
+  <g transform="translate(608, 8)">
+    <rect x="0" y="0" width="284" height="228" rx="14" fill="url(#cardBg)" stroke="#9b5de5" stroke-opacity="0.55" stroke-width="1.4" />
+    <rect x="0" y="0" width="284" height="4" rx="2" fill="#c77dff" filter="url(#glow)" />
+    <circle cx="24" cy="30" r="5" fill="#c77dff" class="blink-3" />
+    <text x="38" y="34" fill="#c77dff" font-size="11.5" font-weight="700" letter-spacing="1.2" class="mono">[03] // AI &amp; ML</text>
+    <text x="20" y="64" fill="#f8fafc" font-size="17" font-weight="800" class="sans">Deep Learning &amp; LLMs</text>
+    <line x1="20" y1="78" x2="264" y2="78" stroke="#1e293b" stroke-width="1" />
+    <text x="20" y="104" fill="#cbd5e1" font-size="12.5" class="mono">&gt; PyTorch / TensorFlow / Sklearn</text>
+    <text x="20" y="130" fill="#cbd5e1" font-size="12.5" class="mono">&gt; RAG Pipelines &amp; Vector Search</text>
+    <text x="20" y="156" fill="#cbd5e1" font-size="12.5" class="mono">&gt; LLM Fine-Tuning &amp; Embeddings</text>
+    <text x="20" y="182" fill="#cbd5e1" font-size="12.5" class="mono">&gt; NLP / Vision / Model Serving</text>
+    <text x="20" y="211" fill="#c77dff" font-size="10.5" font-weight="600" class="mono">STATUS :: NEURAL_INFERENCE</text>
+  </g>
+
+  <!-- Card 4: AI Agent Engineer -->
+  <g transform="translate(908, 8)">
+    <rect x="0" y="0" width="284" height="228" rx="14" fill="url(#cardBg)" stroke="#f72585" stroke-opacity="0.55" stroke-width="1.4" />
+    <rect x="0" y="0" width="284" height="4" rx="2" fill="#f72585" filter="url(#glow)" />
+    <circle cx="24" cy="30" r="5" fill="#f72585" class="blink-4" />
+    <text x="38" y="34" fill="#f72585" font-size="11.5" font-weight="700" letter-spacing="1.2" class="mono">[04] // AGENT ENG</text>
+    <text x="20" y="64" fill="#f8fafc" font-size="17" font-weight="800" class="sans">Autonomous AI Agents</text>
+    <line x1="20" y1="78" x2="264" y2="78" stroke="#1e293b" stroke-width="1" />
+    <text x="20" y="104" fill="#cbd5e1" font-size="12.5" class="mono">&gt; Multi-Agent Swarms &amp; Graphs</text>
+    <text x="20" y="130" fill="#cbd5e1" font-size="12.5" class="mono">&gt; LangGraph / CrewAI / LangChain</text>
+    <text x="20" y="156" fill="#cbd5e1" font-size="12.5" class="mono">&gt; MCP Servers &amp; Tool Execution</text>
+    <text x="20" y="182" fill="#cbd5e1" font-size="12.5" class="mono">&gt; Gemini / OpenAI / Anthropic</text>
+    <text x="20" y="211" fill="#f72585" font-size="10.5" font-weight="600" class="mono">STATUS :: AUTONOMOUS_LOOP</text>
+  </g>
+</svg>
