@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Auto-updates assets/bento-overview.svg from live GitHub GraphQL API stats
-using clean Space Grotesk, Plus Jakarta Sans, and JetBrains Mono vector paths.
+Auto-updates assets/bento-overview.svg (horizontal Metrics, Tenure & Activity row)
+from live GitHub GraphQL API stats.
 """
 import ctypes
 import ctypes.util
@@ -137,43 +137,31 @@ def main():
             bucket_vals.append(sum(x["contributionCount"] for x in seg))
     y_max = max(max(bucket_vals), 25)
 
-    lf_hdr, _, _ = path_el("WHAT I BUILD", "JetBrains Mono Medium 9", 32, 28, fill="#71717a", spacing=1.5)
-    domains = [
-        ("Autonomous AI Agents", "LangGraph · CrewAI · MCP · Tool Calling"),
-        ("AI & Machine Learning", "PyTorch · RAG Pipelines · Fine-Tuning"),
-        ("Full-Stack Systems",    "Next.js · TypeScript · FastAPI · PostgreSQL"),
-        ("Cross-Platform Mobile", "Flutter · Dart · Riverpod · Firebase"),
-    ]
-    dom_els = []
-    for idx, (d_title, d_tech) in enumerate(domains):
-        dy = 68 + idx * 70
-        dt, _, _ = path_el(d_title, "Space Grotesk SemiBold 14", 32, dy, fill="#f4f4f5", spacing=-0.1)
-        ds, _, _ = path_el(d_tech, "Plus Jakarta Sans Regular 11", 32, dy + 24, fill="#71717a")
-        line_el = f'<line x1="32" y1="{dy+56}" x2="452" y2="{dy+56}" stroke="#181c26" stroke-width="1"/>' if idx < 3 else ""
-        dom_els.append(f"{dt}{ds}{line_el}")
-
+    m_hdr, _, _ = path_el("GITHUB METRICS & TENURE", "JetBrains Mono Medium 9", 36, 24, fill="#94a3b8", spacing=1.4)
     stats_data = [
-        (540,  f"{lifetime_contribs}+", "Contributions"),
-        (772,  f"{total_repos}",        "Repositories"),
-        (1004, f"{yrs}+ yrs",           "GitHub Tenure"),
+        (36,  f"{lifetime_contribs}+", "Contributions"),
+        (218, f"{total_repos}",        "Repositories"),
+        (388, f"{yrs}+ yrs",           "GitHub Tenure"),
     ]
     stat_els = []
     for idx, (sx, s_big, s_lbl) in enumerate(stats_data):
-        sb, _, _ = path_el(s_big, "Space Grotesk Bold 28", sx, 28, fill="#fafafa", spacing=-0.5)
-        sl, _, _ = path_el(s_lbl, "Plus Jakarta Sans Regular 11", sx, 76, fill="#71717a")
-        sep = f'<line x1="{sx-32}" y1="28" x2="{sx-32}" y2="98" stroke="#181c26" stroke-width="1"/>' if idx > 0 else ""
+        sb, _, _ = path_el(s_big, "Space Grotesk Bold 28", sx, 52, fill="#fafafa", spacing=-0.5)
+        sl, _, _ = path_el(s_lbl, "Plus Jakarta Sans Medium 11", sx, 98, fill="#94a3b8")
+        sep = f'<line x1="{sx-24}" y1="54" x2="{sx-24}" y2="118" stroke="#1b202c" stroke-width="1"/>' if idx > 0 else ""
         stat_els.append(f"{sep}{sb}{sl}")
 
-    act_hdr, _, _ = path_el("CONTRIBUTION ACTIVITY", "JetBrains Mono Medium 9", 536, 170, fill="#71717a", spacing=1.5)
-    langs = [("TypeScript", "#34d399"), ("Dart", "#2dd4bf"), ("Python", "#94a3b8"), ("C++", "#52525b")]
+    langs = [("TypeScript · 36%", "#34d399"), ("Dart · 19%", "#2dd4bf"), ("C++ · 15%", "#94a3b8"), ("Python · 12%", "#64748b")]
     lang_els = []
-    lx = 860
+    lx = 36
     for lname, lcol in langs:
-        lt, lw, _ = path_el(lname, "Plus Jakarta Sans Medium 10", lx + 11, 168.5, fill="#a1a1aa")
-        lang_els.append(f'<circle cx="{lx}" cy="177" r="3" fill="{lcol}"/>{lt}')
+        lt, lw, _ = path_el(lname, "Plus Jakarta Sans Medium 10", lx + 11, 148, fill="#cbd5e1")
+        lang_els.append(f'<circle cx="{lx}" cy="156" r="3.2" fill="{lcol}"/>{lt}')
         lx += int(lw + 26)
 
-    gx0, gx1, gy_top, gy_bot = 536.0, 1168.0, 218.0, 326.0
+    act_hdr, _, _ = path_el("CONTRIBUTION ACTIVITY", "JetBrains Mono Medium 9", 610, 24, fill="#94a3b8", spacing=1.4)
+    act_sub, _, _ = path_el("Last 12 Months · Live Sync", "Plus Jakarta Sans Medium 10", 1164, 23, fill="#34d399", align="right")
+
+    gx0, gx1, gy_top, gy_bot = 610.0, 1164.0, 66.0, 164.0
     pts = [
         (gx0 + (i / max(1, len(bucket_vals) - 1)) * (gx1 - gx0), gy_bot - (val / float(y_max)) * (gy_bot - gy_top))
         for i, val in enumerate(bucket_vals)
@@ -183,32 +171,32 @@ def main():
     area_d = f"{curve_d} L {pts[-1][0]:.1f} {gy_bot:.1f} L {pts[0][0]:.1f} {gy_bot:.1f} Z"
     last_x, last_y = pts[-1]
 
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 356" width="100%" height="100%">
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 196" width="100%" height="100%">
   <defs>
-    <linearGradient id="bentoBg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0b0e14"/>
-      <stop offset="100%" stop-color="#090b10"/>
+    <linearGradient id="mBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d1119"/>
+      <stop offset="100%" stop-color="#090c12"/>
     </linearGradient>
     <linearGradient id="emeraldArea" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#34d399" stop-opacity="0.22"/>
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.24"/>
       <stop offset="100%" stop-color="#34d399" stop-opacity="0.0"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="2" width="482" height="352" rx="18" fill="url(#bentoBg)" stroke="#1e222d" stroke-width="1.2"/>
-  {lf_hdr}
-  {"".join(dom_els)}
-  <rect x="504" y="2" width="695" height="124" rx="18" fill="url(#bentoBg)" stroke="#1e222d" stroke-width="1.2"/>
+  <rect x="8" y="6" width="552" height="184" rx="18" fill="url(#mBg)" stroke="#1f2533" stroke-width="1.3"/>
+  {m_hdr}
   {"".join(stat_els)}
-  <rect x="504" y="144" width="695" height="210" rx="18" fill="url(#bentoBg)" stroke="#1e222d" stroke-width="1.2"/>
-  {act_hdr}
+  <line x1="36" y1="134" x2="532" y2="134" stroke="#181d29" stroke-width="1"/>
   {"".join(lang_els)}
-  <line x1="536" y1="{gy_bot:.1f}" x2="1168" y2="{gy_bot:.1f}" stroke="#181c26" stroke-width="1"/>
+  <rect x="580" y="6" width="612" height="184" rx="18" fill="url(#mBg)" stroke="#1f2533" stroke-width="1.3"/>
+  {act_hdr}
+  {act_sub}
+  <line x1="610" y1="{gy_bot:.1f}" x2="1164" y2="{gy_bot:.1f}" stroke="#181d29" stroke-width="1"/>
   <path d="{area_d}" fill="url(#emeraldArea)"/>
   <path d="{curve_d}" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linecap="round"/>
   <circle cx="{pts[0][0]:.1f}" cy="{pts[0][1]:.1f}" r="3.5" fill="#ecfdf5">
-    <animateMotion path="{rel_curve_d}" dur="7s" repeatCount="indefinite"/>
+    <animateMotion path="{rel_curve_d}" dur="6.5s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="{last_x:.1f}" cy="{last_y:.1f}" r="8" fill="#34d399" fill-opacity="0.2">
+  <circle cx="{last_x:.1f}" cy="{last_y:.1f}" r="8" fill="#34d399" fill-opacity="0.22">
     <animate attributeName="r" values="5;10;5" dur="2.4s" repeatCount="indefinite"/>
   </circle>
   <circle cx="{last_x:.1f}" cy="{last_y:.1f}" r="3.5" fill="#34d399"/>
@@ -217,7 +205,7 @@ def main():
     with open(out_p, "w") as f:
         f.write(svg)
     ET.parse(out_p)
-    print("Updated bento-overview.svg cleanly.")
+    print("Updated horizontal bento-overview.svg cleanly.")
 
 
 if __name__ == "__main__":

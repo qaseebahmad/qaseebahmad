@@ -20,7 +20,12 @@
 
 <br />
 
-<img src="./assets/bento-overview.svg" width="100%" alt="Overview, Core Domains & GitHub Metrics" />
+<img src="./assets/sec-build.svg" width="100%" alt="What I Build — Core Architecture" />
+<img src="./assets/architecture-hub.svg" width="100%" alt="2x2 Animated Lifeline Architecture Hub" />
+
+<br />
+
+<img src="./assets/bento-overview.svg" width="100%" alt="GitHub Metrics, Tenure & Contribution Activity" />
 
 <br /><br />
 
